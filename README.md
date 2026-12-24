@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Eshwar187/leetcode/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/Eshwar187/leetcode/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/Eshwar187/leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Eshwar187/leetcode/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Eshwar187/leetcode/tree/master/0367-valid-perfect-square) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Eshwar187/leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Eshwar187/leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Eshwar187/leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Eshwar187/leetcode/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
